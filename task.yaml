@@ -1,0 +1,15 @@
+id: medium_inventory_management
+version: "1.0"
+name: "Inventory Management - Medium Task"
+description: |
+  You are given a list of items stored in a warehouse. Each item has a name and a quantity.
+  Write a shell script that:
+   1. Reads items from data/items.txt
+   2. Calculates total number of items
+   3. Finds the item with the highest quantity
+   4. Outputs the result in plain text
+
+expected_output: |
+  TOTAL_ITEMS=<number>
+  TOP_ITEM=<item_name>
+  TOP_QUANTITY=<quantity>

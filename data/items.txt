@@ -1,0 +1,4 @@
+apples 50
+oranges 30
+mangoes 60
+bananas 40
